@@ -1,0 +1,49 @@
+/* ============================================
+   Design Tokens — "Black Comet" system
+   ============================================ */
+:root {
+  /* Surfaces */
+  --bg: #050505;
+  --surface: #0f0f0f;
+  --card: #141414;
+  --card-hover: #181c24;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  /* Text */
+  --text: #ffffff;
+  --text-secondary: #a0a0a0;
+  --text-muted: #6b6b6b;
+
+  /* Accent */
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.12);
+  --accent-glow: rgba(59, 130, 246, 0.45);
+  --accent-2: #7c3aed;
+  --comet-gradient: linear-gradient(90deg, rgba(59, 130, 246, 0) 0%, #3b82f6 45%, #c4b5fd 65%, rgba(124, 58, 237, 0) 100%);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Type scale */
+  --fs-eyebrow: 0.78rem;
+  --fs-body: 1rem;
+  --fs-h3: clamp(1.3rem, 1.5vw, 1.6rem);
+  --fs-h2: clamp(2rem, 4vw, 2.75rem);
+  --fs-h1: clamp(2.75rem, 6vw, 4.75rem);
+
+  /* Layout */
+  --container: 1180px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --gap: 24px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 250ms;
+  --t-med: 380ms;
+  --t-slow: 600ms;
+}
